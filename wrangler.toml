@@ -1,4 +1,4 @@
-name = "chat-demo"
+name = "chat-test"
 compatibility_date = "2024-01-01"
 
 main = "src/chat.mjs"
